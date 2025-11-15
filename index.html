@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">وكالة قافلة المسك  - رحلات العمرة المميزة</title>
+  <meta name="description" id="meta-description" content="وكالة متخصصة في تنظيم رحلات العمرة بأسعار مناسبة وخدمات شاملة. احجز عمرتك الآن واستمتع برحلة روحية لا تُنسى." />
+  <meta name="keywords" id="meta-keywords" content="عمرة, رحلات عمرة, وكالة عمرة, تأشيرة عمرة, باقات عمرة, العمرة من الجزائر" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="config.js"></script>
+  <style>
+    :root {
+      --primary: #1a4b8c;
+      --secondary: #ff7e00;
+      --accent: #8B4513;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --success: #28a745;
+      --whatsapp: #25D366;
+      --gradient-primary: linear-gradient(135deg, #1a4b8c 0%, #2c6cb0 100%);
+      --gradient-secondary: linear-gradient(135deg, #ff7e00 0%, #ff9b00 100%);
+      --gradient-hero: linear-gradient(135deg, rgba(26, 75, 140, 0.85) 0%, rgba(44, 108, 176, 0.9) 100%);
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f5f5f5;
+      color: var(--dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .btn {
+      padding: 15px 40px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      display: inline-block;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .btn:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateX(-100%);
+      transition: transform 0.3s ease;
+    }
+    .btn:hover:after {
+      transform: translateX(0);
+    }
+    .btn-primary {
+      background: var(--gradient-secondary);
+      color: white;
+      box-shadow: 0 4px 15px rgba(255, 126, 0, 0.3);
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 126, 0, 0.4);
+    }
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: white;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+    }
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      box-shadow: 0 4px 15px rgba(26, 75, 140, 0.1);
+    }
+    .btn-secondary:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(26, 75, 140, 0.2);
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-title h2 {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 15px;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2:after {
+      content: '';
+      position: absolute;
+      width: 80px;
+      height: 4px;
+      background: var(--secondary);
+      bottom: -10px;
+      right: 50%;
+      transform: translateX(50%);
+    }
+    .section-title p {
+      font-size: 1.2rem;
+      color: #666;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    header {
+      background: var(--gradient-primary);
+      color: white;
+      padding: 15px 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .header-hidden {
+      transform: translateY(-100%);
+    }
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .logo i {
+      font-size: 2.5rem;
+      color: var(--secondary);
+    }
+    .logo h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+    .logo span {
+      display: block;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      padding: 5px 10px;
+      border-radius: 4px;
+      position: relative;
+    }
+    nav a:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: var(--secondary);
+      bottom: 0;
+      right: 0;
+      transition: width 0.3s ease;
+    }
+    nav a:hover {
+      color: var(--secondary);
+    }
+    nav a:hover:after {
+      width: 100%;
+    }
+    .header-contact {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .whatsapp-header {
+      display: flex;
+      align-items: center;
+      background: var(--whatsapp);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .whatsapp-header:hover {
+      background: #128C7E;
+      transform: translateY(-2px);
+    }
+    .whatsapp-header i {
+      margin-left: 8px;
+    }
+    .cta-button {
+      background: var(--gradient-secondary);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(255, 126, 0, 0.3);
+    }
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 126, 0, 0.4);
+    }
+    .mobile-menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 80%;
+      max-width: 300px;
+      height: 100vh;
+      background: var(--gradient-primary);
+      z-index: 1100;
+      padding: 80px 20px 20px;
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      overflow-y: auto;
+    }
+    .mobile-nav.active {
+      transform: translateX(0);
+    }
+    .mobile-nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .mobile-nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.2rem;
+      padding: 12px 15px;
+      border-radius: 8px;
+      display: block;
+      transition: all 0.3s ease;
+    }
+    .mobile-nav a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--secondary);
+    }
+    .mobile-nav-close {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1050;
+    }
+    .overlay.active {
+      display: block;
+    }
+    .hero {
+      background: var(--gradient-hero), url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 150px 0 100px;
+      text-align: center;
+      position: relative;
+    }
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+      animation: fadeIn 1.5s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .features {
+      padding: 80px 0;
+      background: white;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      border: 1px solid #eee;
+      position: relative;
+      overflow: hidden;
+    }
+    .feature-card:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 5px;
+      background: var(--gradient-secondary);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    .feature-card:hover:before {
+      transform: scaleX(1);
+    }
+    .feature-icon {
+      width: 80px;
+      height: 80px;
+      background: rgba(26, 75, 140, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: var(--primary);
+      font-size: 2rem;
+      transition: all 0.3s ease;
+    }
+    .feature-card:hover .feature-icon {
+      background: var(--gradient-primary);
+      color: white;
+      transform: scale(1.1);
+    }
+    .feature-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+    .packages {
+      padding: 80px 0;
+      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+    }
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .package-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+    .package-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+    .package-header {
+      background: var(--gradient-primary);
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+    .package-header h3 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    .package-price {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin: 15px 0;
+    }
+    .package-features {
+      padding: 30px;
+    }
+    .package-features ul {
+      list-style: none;
+    }
+    .package-features li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      position: relative;
+      padding-right: 30px;
+    }
+    .package-features li:before {
+      content: '✓';
+      position: absolute;
+      right: 0;
+      color: var(--success);
+      font-weight: bold;
+    }
+    .package-card.featured {
+      transform: scale(1.05);
+      border: 2px solid var(--secondary);
+    }
+    .package-card.featured .package-header {
+      background: var(--gradient-secondary);
+    }
+    .badge {
+      background: var(--gradient-secondary);
+      color: white;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      position: absolute;
+      top: -10px;
+      left: 20px;
+      z-index: 2;
+    }
+    .steps {
+      padding: 80px 0;
+      background: white;
+    }
+    .steps-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 50px;
+    }
+    .step {
+      flex: 1;
+      min-width: 200px;
+      text-align: center;
+      position: relative;
+    }
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0 auto 20px;
+      position: relative;
+      z-index: 2;
+    }
+    .step:not(:last-child):after {
+      content: '';
+      position: absolute;
+      top: 30px;
+      right: -50%;
+      width: 100%;
+      height: 2px;
+      background: #ddd;
+      z-index: 1;
+    }
+    .step h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+    .testimonials {
+      padding: 80px 0;
+      background: linear-gradient(to bottom, #e9ecef, #f8f9fa);
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .testimonial-card {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      position: relative;
+    }
+    .testimonial-card:before {
+      content: '"';
+      font-size: 5rem;
+      color: rgba(26, 75, 140, 0.1);
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      line-height: 1;
+    }
+    .testimonial-text {
+      margin-bottom: 20px;
+      font-style: italic;
+      line-height: 1.8;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .author-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+    }
+    .author-info h4 {
+      margin-bottom: 5px;
+      color: var(--primary);
+    }
+    .author-info p {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    .media-gallery {
+      padding: 80px 0;
+      background: white;
+    }
+    .gallery-tabs {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .gallery-tab {
+      background: #f8f9fa;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      color: var(--dark);
+    }
+    .gallery-tab.active {
+      background: var(--gradient-primary);
+      color: white;
+    }
+    .gallery-tab:hover:not(.active) {
+      background: #e9ecef;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .gallery-item {
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      aspect-ratio: 4/3;
+    }
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+    .gallery-item img, .gallery-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .gallery-item:hover img, .gallery-item:hover video {
+      transform: scale(1.05);
+    }
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+      color: white;
+      padding: 20px;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover .gallery-overlay {
+      transform: translateY(0);
+    }
+    .gallery-overlay h4 {
+      margin-bottom: 5px;
+      font-size: 1.1rem;
+    }
+    .gallery-overlay p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    .media-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255, 255, 255, 0.8);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .media-play-btn i {
+      color: var(--primary);
+      font-size: 1.5rem;
+      margin-right: -3px;
+    }
+    .media-play-btn:hover {
+      background: white;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    .gallery-load-more {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .faq-section {
+      padding: 80px 0;
+      background: #f8f9fa;
+    }
+    .faq-item {
+      margin-bottom: 15px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    }
+    .faq-question {
+      background: white;
+      padding: 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      color: var(--primary);
+      transition: all 0.3s ease;
+    }
+    .faq-question:hover {
+      background: #f0f7ff;
+    }
+    .faq-answer {
+      background: white;
+      padding: 0 20px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 500px;
+      padding: 20px;
+      border-top: 1px solid #eee;
+    }
+    .faq-item.active .faq-question i {
+      transform: rotate(180deg);
+    }
+.map-section {
+    padding: 60px 0;
+    background: white;
+  }
+
+  .map-container {
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+  }
+
+  .map-container.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 768px) {
+    .map-container {
+      height: 300px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .map-container {
+      height: 250px;
+    }
+  }
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+    }
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+    }
+    .contact-icon {
+      width: 50px;
+      height: 50px;
+      background: rgba(26, 75, 140, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      transition: all 0.3s ease;
+    }
+    .contact-item:hover .contact-icon {
+      background: var(--gradient-primary);
+      color: white;
+      transform: scale(1.1);
+    }
+    .contact-details h4 {
+      margin-bottom: 5px;
+      color: var(--primary);
+    }
+    .contact-form {
+      background: #f8f9fa;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--primary);
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+    .form-control:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(26, 75, 140, 0.1);
+      outline: none;
+    }
+    footer {
+      background: var(--gradient-primary);
+      color: white;
+      padding: 60px 0 20px;
+    }
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    .footer-col h3:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 50px;
+      height: 2px;
+      background: var(--secondary);
+    }
+    .footer-col ul {
+      list-style: none;
+    }
+    .footer-col ul li {
+      margin-bottom: 10px;
+    }
+    .footer-col a {
+      color: #ddd;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .footer-col a:hover {
+      color: var(--secondary);
+      padding-right: 5px;
+    }
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      transition: all 0.3s ease;
+    }
+    .social-links a:hover {
+      background: var(--secondary);
+      transform: translateY(-3px);
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      left: 25px;
+      background-color: var(--whatsapp);
+      color: #FFF;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      animation: pulse 2s infinite;
+    }
+    .whatsapp-float:hover {
+      background: #128C7E;
+      transform: scale(1.1);
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .scroll-top {
+      position: fixed;
+      bottom: 100px;
+      left: 25px;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 99;
+      opacity: 0;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+    .scroll-top.visible {
+      opacity: 1;
+    }
+    .scroll-top:hover {
+      background: #0066a6;
+      transform: translateY(-3px);
+    }
+    .chatbot-container {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 1000;
+    }
+    .chatbot-button {
+      width: 60px;
+      height: 60px;
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+      animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+      40% {transform: translateY(-10px);}
+      60% {transform: translateY(-5px);}
+    }
+    .chatbot-button:hover {
+      background: #0066a6;
+      transform: scale(1.1);
+    }
+    .chatbot-window {
+      position: absolute;
+      bottom: 70px;
+      right: 0;
+      width: 350px;
+      height: 500px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .chatbot-header {
+      background: var(--gradient-primary);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chatbot-header h3 {
+      margin: 0;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .chatbot-close {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .chatbot-messages {
+      flex: 1;
+      padding: 15px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .message {
+      max-width: 80%;
+      padding: 12px 15px;
+      border-radius: 18px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .bot-message {
+      background: #f0f0f0;
+      color: #333;
+      align-self: flex-start;
+      border-bottom-right-radius: 5px;
+    }
+    .user-message {
+      background: var(--primary);
+      color: white;
+      align-self: flex-end;
+      border-bottom-left-radius: 5px;
+    }
+    .quick-questions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .quick-question {
+      background: #e9ecef;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 15px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .quick-question:hover {
+      background: #dee2e6;
+    }
+    .chatbot-input {
+      display: flex;
+      padding: 15px;
+      border-top: 1px solid #eee;
+      gap: 10px;
+    }
+    .chatbot-input input {
+      flex: 1;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 25px;
+      outline: none;
+      font-size: 14px;
+    }
+    .chatbot-input button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .chatbot-input button:hover {
+      background: #0066a6;
+    }
+    @media (max-width: 992px) {
+      .package-card.featured { transform: scale(1); }
+      .step:not(:last-child):after { display: none; }
+    }
+    @media (max-width: 768px) {
+      .desktop-nav { display: none; }
+      .mobile-menu-toggle { display: block; }
+      .header-contact { display: none; }
+      .chatbot-container { right: 20px; bottom: 90px; }
+      .whatsapp-float { bottom: 20px; left: 20px; }
+      .scroll-top { left: 20px; bottom: 90px; }
+    }
+    @media (max-width: 576px) {
+      .hero-buttons { flex-direction: column; align-items: center; }
+      .btn { width: 100%; max-width: 300px; }
+      .steps-container { flex-direction: column; gap: 40px; }
+      .gallery-tabs { flex-direction: column; align-items: center; }
+      .gallery-tab { width: 100%; max-width: 250px; }
+      .gallery-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="sr-only">انتقل إلى المحتوى الرئيسي</a>
+
+  <header id="mainHeader">
+    <div class="container header-container">
+      <div class="logo">
+        <i class="fas fa-kaaba" aria-hidden="true" id="logo-icon"></i>
+        <div>
+          <h1 id="agency-name">وكالة قافلة المسك </h1>
+          <span id="agency-tagline">رحلات عمرة لا تُنسى</span>
+        </div>
+      </div>
+      <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="#الرئيسية">الرئيسية</a></li>
+          <li><a href="#من-نحن">من نحن</a></li>
+          <li><a href="#باقاتنا">باقاتنا</a></li>
+          <li><a href="#خدماتنا">خدماتنا</a></li>
+          <li><a href="#معرض-الوسائط">معرض الوسائط</a></li>
+          <li><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a></li>
+          <li><a href="#اتصل-بنا">اتصل بنا</a></li>
+        </ul>
+      </nav>
+      <div class="header-contact">
+        <a href="#" class="whatsapp-header" id="whatsapp-header-link" aria-label="واتساب">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> واتساب
+        </a>
+        <button class="cta-button">احجز الآن</button>
+      </div>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="فتح القائمة">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="القائمة الرئيسية للجوال">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="إغلاق القائمة">
+      <i class="fas fa-times" aria-hidden="true"></i>
+    </button>
+    <ul>
+      <li><a href="#الرئيسية">الرئيسية</a></li>
+      <li><a href="#من-نحن">من نحن</a></li>
+      <li><a href="#باقاتنا">باقاتنا</a></li>
+      <li><a href="#خدماتنا">خدماتنا</a></li>
+      <li><a href="#معرض-الوسائط">معرض الوسائط</a></li>
+      <li><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a></li>
+      <li><a href="#اتصل-بنا">اتصل بنا</a></li>
+      <li><a href="#" class="whatsapp-header" id="whatsapp-mobile-link" style="justify-content:center;margin-top:20px;">
+        <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+      </a></li>
+      <li><button class="cta-button" style="width:100%;margin-top:10px;">احجز الآن</button></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="الرئيسية">
+    <div class="container hero-content">
+      <h2 id="hero-title">رحلتك الروحية... تبدأ من هنا</h2>
+      <p id="hero-subtitle">نحوّل حلمك بأداء العمرة إلى واقع ميسر مع خدمات شاملة تغطي كل تفاصيل رحلتك من لحظة التفكير حتى العودة</p>
+      <div class="hero-buttons">
+        <a href="#باقاتنا" class="btn btn-primary">اكتشف باقاتنا</a>
+        <a href="#" class="btn btn-whatsapp" id="hero-whatsapp">
+          <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+        </a>
+        <a href="#اتصل-بنا" class="btn btn-secondary">تواصل معنا</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="من-نحن">
+    <div class="container">
+      <div class="section-title">
+        <h2>لماذا تختار وكالة قافلة المسك ؟</h2>
+        <p>نفخر في وكالة قافلة المسك  بأننا شريكك الموثوق في رحلتك الروحية، نضمن لك تجربة عمرة ميسرة وخالية من المتاعب</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-award"></i></div>
+          <h3>خبرة طويلة</h3>
+          <p>نتمتع بخبرة تمتد لسنوات في تنظيم رحلات العمرة باحترافية عالية</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+          <h3>تراخيص رسمية</h3>
+          <p>نحن شركة معتمدة من الجهات الرسمية ذات الصلة، مما يضمن لك تعاملًا آمنًا ومضمونًا</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-concierge-bell"></i></div>
+          <h3>خدمات متكاملة</h3>
+          <p>نقدم باقة شاملة تشمل التأشيرات، الحجوزات، النقل، والإقامة لتوفر عليك عناء الترتيبات</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-user-friends"></i></div>
+          <h3>مرشدون دينيون</h3>
+          <p>نضع بين يديك مرشدين دينيين متخصصين ليرشدوك خلال أداء المناسك</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <h3>دعم 24/7</h3>
+          <p>فريق دعم متواجد على مدار الساعة لمساعدتك في أي استفسار أو طوارئ خلال رحلتك</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+          <h3>أسعار تنافسية</h3>
+          <p>نقدم أفضل الخدمات بأسعار تنافسية مع مرونة في الدفع وتقسيط ميسر</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="packages" id="باقاتنا">
+    <div class="container">
+      <div class="section-title">
+        <h2>باقات العمرة المميزة</h2>
+        <p>اختر الباقة المناسبة لاحتياجاتك واستمتع برحلة عمرة لا تُنسى</p>
+      </div>
+      <div class="packages-grid" id="packages-container">
+        <div class="package-card featured">
+          <div class="badge">الأكثر شيوعاً</div>
+          <div class="package-header">
+            <h3>الباقة المميزة</h3>
+            <div class="package-price">$1,200</div>
+            <p>تبدأ من</p>
+          </div>
+          <div class="package-features">
+            <ul>
+              <li>تأشيرة عمرة</li>
+              <li>تذاكر طيران ذهاب وعودة</li>
+              <li>فندق 5 نجوم قريب من الحرم</li>
+              <li>وجبات إفطار يومية</li>
+              <li>نقل من المطار وإليه</li>
+              <li>مرشد ديني مرافق</li>
+              <li>تأمين صحي</li>
+            </ul>
+            <a href="https://wa.me/1234567890?text=استفسار عن الباقة المميزة" 
+               target="_blank" class="cta-button" style="width:100%;margin-top:20px;display:block;text-decoration:none;">
+              استفسر عبر واتساب
+            </a>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-header">
+            <h3>الباقة الأساسية</h3>
+            <div class="package-price">$800</div>
+            <p>تبدأ من</p>
+          </div>
+          <div class="package-features">
+            <ul>
+              <li>تأشيرة عمرة</li>
+              <li>تذاكر طيران ذهاب وعودة</li>
+              <li>فندق 4 نجوم</li>
+              <li>وجبات إفطار يومية</li>
+              <li>نقل من المطار وإليه</li>
+              <li>مرشد ديني مرافق</li>
+            </ul>
+            <a href="https://wa.me/1234567890?text=استفسار عن الباقة الأساسية" 
+               target="_blank" class="cta-button" style="width:100%;margin-top:20px;display:block;text-decoration:none;">
+              استفسر عبر واتساب
+            </a>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-header">
+            <h3>الباقة الفاخرة</h3>
+            <div class="package-price">$1,800</div>
+            <p>تبدأ من</p>
+          </div>
+          <div class="package-features">
+            <ul>
+              <li>تأشيرة عمرة</li>
+              <li>تذاكر طيران درجة رجال الأعمال</li>
+              <li>فندق 5 نجوم فاخر</li>
+              <li>وجبات كاملة</li>
+              <li>نقل فاخر من المطار وإليه</li>
+              <li>مرشد ديني خاص</li>
+              <li>تأمين صحي ممتاز</li>
+              <li>جولة سياحية في مكة</li>
+            </ul>
+            <a href="https://wa.me/1234567890?text=استفسار عن الباقة الفاخرة" 
+               target="_blank" class="cta-button" style="width:100%;margin-top:20px;display:block;text-decoration:none;">
+              استفسر عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="خدماتنا">
+    <div class="container">
+      <div class="section-title">
+        <h2>خطوات سهلة لتأمين عمرتك</h2>
+        <p>عملية بسيطة ومباشرة لضمان رحلة عمرة ميسرة ومريحة</p>
+      </div>
+      <div class="steps-container">
+        <div class="step"><div class="step-number">1</div><h4>الاتصال بنا</h4><p>اتصل بفريقنا أو املأ نموذج الحجز عبر الموقع</p></div>
+        <div class="step"><div class="step-number">2</div><h4>اختيار الباقة</h4><p>اختر الباقة المناسبة لميزانيتك وتوقعاتك</p></div>
+        <div class="step"><div class="step-number">3</div><h4>تسليم المستندات</h4><p>سلمنا جواز سفرك وصورك الشخصية لإتمام الإجراءات</p></div>
+        <div class="step"><div class="step-number">4</div><h4>استلام التأشيرة</h4><p>استلم تأشيرتك الإلكترونية خلال 24-48 ساعة</p></div>
+        <div class="step"><div class="step-number">5</div><h4>بدء الرحلة</h4><p>استعد لرحلة روحية لا تُنسى بكل تفاصيلها المؤمنة</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-title">
+        <h2>آراء عملائنا</h2>
+        <p>انطباعات وتجارب حقيقية من عملائنا الكرام</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-text">"كنت خائفة من أول مرة أذهب فيها للعمرة، لكني فضلت التعامل مع وكالة قافلة المسك ، وكانت تجربة لن أنساها أبدًا..."</div>
+          <div class="testimonial-author">
+            <div class="author-avatar">ف</div>
+            <div class="author-info"><h4>فاطمة أحمد</h4><p>باتنة</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-text">"أداء العمرة مع وكالة قافلة المسك  كان حلماً تحقق. شعرت أنني في بيت، لا في رحلة..."</div>
+          <div class="testimonial-author">
+            <div class="author-avatar">م</div>
+            <div class="author-info"><h4>محمد عبد الله</h4><p>المسيلة</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-text">"رحلة العمرة مع وكالة قافلة المسك  كانت من أفضل التجارب في حياتي..."</div>
+          <div class="testimonial-author">
+            <div class="author-avatar">ع</div>
+            <div class="author-info"><h4>عبد الصمد محمود</h4><p>الجزائر العاصمة</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="media-gallery" id="معرض-الوسائط">
+    <div class="container">
+      <div class="section-title">
+        <h2>معرض الوسائط</h2>
+        <p>شاهد أبرز اللحظات من رحلات العمرة التي نظمناها لعملائنا الكرام</p>
+      </div>
+      <div class="gallery-tabs">
+        <button class="gallery-tab active" data-filter="all">الكل</button>
+        <button class="gallery-tab" data-filter="photos">الصور</button>
+        <button class="gallery-tab" data-filter="videos">الفيديوهات</button>
+        <button class="gallery-tab" data-filter="trips">رحلات العمرة</button>
+      </div>
+      <div class="gallery-grid" id="drive-gallery-grid">
+        <div class="gallery-item">
+          <img src="" alt="الكعبة المشرفة">
+          <div class="gallery-overlay">
+            <h4>الكعبة المشرفة</h4>
+            <p>لقطة رائعة للكعبة المشرفة في الحرم المكي</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="" alt="المسجد النبوي">
+          <div class="gallery-overlay">
+            <h4>المسجد النبوي</h4>
+            <p>صورة للمسجد النبوي الشريف في المدينة المنورة</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="" alt="مجموعة معتمرين">
+          <div class="gallery-overlay">
+            <h4>مجموعة معتمرين</h4>
+            <p>مجموعة من المعتمرين أثناء أداء المناسك</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="media-play-btn">
+            <i class="fas fa-play"></i>
+          </div>
+          <img src="" alt="فيديو رحلة عمرة">
+          <div class="gallery-overlay">
+            <h4>رحلة عمرة</h4>
+            <p>تقرير مصور عن رحلة عمرة ناجحة</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-load-more">
+        <button class="cta-button" id="load-more-btn" style="display:none;">شاهد المزيد</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="الأسئلة-الشائعة">
+    <div class="container">
+      <div class="section-title">
+        <h2>الأسئلة الشائعة</h2>
+        <p>إجابات على أكثر الأسئلة شيوعاً حول رحلات العمرة</p>
+      </div>
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question">ما هي الوثائق المطلوبة للحصول على تأشيرة العمرة؟<i class="fas fa-chevron-down"></i></div>
+          <div class="faq-answer"><p>الوثائق المطلوبة هي: جواز سفر ساري المفعول لمدة لا تقل عن 6 أشهر، صورتان شخصيتان بخلفية بيضاء، استمارة طلب تأشيرة العمرة، وبطاقة الهوية الوطنية.</p></div>
+        </div>
+        <div class="faq-item"><div class="faq-question">كم تستغرق مدة استخراج تأشيرة العمرة؟<i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>عادةً ما تستغرق عملية استخراج التأشيرة من 3 إلى 7 أيام عمل، وقد تزيد هذه المدة في مواسم الذروة.</p></div></div>
+        <div class="faq-item"><div class="faq-question">هل يمكنني تعديل أو إلغاء الحجز؟<i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>نعم، يمكن تعديل أو إلغاء الحجز حسب الشروط والأحكام المتفق عليها وقت الحجز، مع العلم أن بعض الخدمات قد تكون غير قابلة للاسترجاع.</p></div></div>
+        <div class="faq-item"><div class="faq-question">ما هي مدة رحلة العمرة النموذجية؟<i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>مدة الرحلة النموذجية تتراوح بين 10 إلى 15 يومًا، ويمكن تخصيص المدة حسب رغبة العميل وتوفر التذاكر والفنادق.</p></div></div>
+        <div class="faq-item"><div class="faq-question">هل تقدمون خدمة التقسيط؟<i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>نعم، نقدم خيارات متعددة للدفع تشمل الدفع الكامل والتقسيط على عدة أشهر، مع مراعاة الشروط والأحكام.</p></div></div>
+        <div class="faq-item"><div class="faq-question">ما هي مزايا السفر مع مجموعة؟<i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>السفر مع مجموعة يوفر لك مرشدًا دينيًا مرافقًا، أسعارًا تنافسية، وتجربة جماعية ممتعة تتيح لك التعرف على معتمرين آخرين.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+<section class="map-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>موقعنا</h2>
+      <p>زورونا في مكتبنا لتخطيط رحلتكم الروحية</p>
+    </div>
+    <div class="map-container fade-in" id="map-container">
+      <!-- Google Map Embed -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3386.213647123093!2d6.167166315537372!3d35.54938108012016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f41120f325acff%3A0xb967a7671a3455fe!2z2KfZhNiz2LbYuCDYp9is2KfZhNmK2LLZiti32KfYp9mE2KfZhCDYqtio2KfZgNio2LHZiNmF2YbYtiDZiNis2KfZhQ!5e0!3m2!1sar!2sdz!4v1700000000000!5m2!1sar!2sdz"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+  <section class="contact" id="اتصل-بنا">
+    <div class="container">
+      <div class="section-title">
+        <h2>تواصل معنا</h2>
+        <p>نحن هنا لمساعدتك في تحقيق حلم العمرة، تواصل معنا اليوم</p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info" id="contact-info-list">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-details"><h4>عنواننا</h4><p>شارع الاستقلال، وسط المدينة، الجزائر العاصمة</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-details"><h4>هاتفنا</h4><p>+213 123 456 789</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="contact-details"><h4>واتساب</h4><p>+213 123 456 789</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-details"><h4>بريدنا الإلكتروني</h4><p>info@almuhajir-travel.com</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-details"><h4>مواعيد العمل</h4><p>من السبت إلى الخميس: 8:00 ص - 6:00 م</p></div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3 style="margin-bottom:20px;color:var(--primary);">أرسل لنا رسالة</h3>
+          <form>
+            <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" class="form-control" placeholder="أدخل اسمك الكامل"></div>
+            <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" class="form-control" placeholder="أدخل رقم هاتفك"></div>
+            <div class="form-group"><label for="email">البريد الإلكتروني</label><input type="email" id="email" class="form-control" placeholder="أدخل بريدك الإلكتروني"></div>
+            <div class="form-group"><label for="package">اختر الباقة</label><select id="package" class="form-control"><option>اختر الباقة المناسبة</option><option>الباقة الأساسية</option><option>الباقة المميزة</option><option>الباقة الفاخرة</option></select></div>
+            <div class="form-group"><label for="message">الرسالة</label><textarea id="message" class="form-control" rows="4" placeholder="أدخل رسالتك هنا..."></textarea></div>
+            <button type="submit" class="cta-button" style="width:100%;">أرسل الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3 id="footer-agency-name">وكالة قافلة المسك </h3>
+          <p>نحوّل حلمك بأداء العمرة إلى واقع ميسر مع خدمات شاملة تغطي كل تفاصيل رحلتك من لحظة التفكير حتى العودة.</p>
+          <div class="social-links" id="social-links-footer">
+            <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="#الرئيسية">الرئيسية</a></li>
+            <li><a href="#من-نحن">من نحن</a></li>
+            <li><a href="#باقاتنا">باقاتنا</a></li>
+            <li><a href="#خدماتنا">خدماتنا</a></li>
+            <li><a href="#معرض-الوسائط">معرض الوسائط</a></li>
+            <li><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a></li>
+            <li><a href="#اتصل-بنا">اتصل بنا</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>باقاتنا</h3>
+          <ul>
+            <li><a href="#باقاتنا">الباقة الأساسية</a></li>
+            <li><a href="#باقاتنا">الباقة المميزة</a></li>
+            <li><a href="#باقاتنا">الباقة الفاخرة</a></li>
+            <li><a href="#باقاتنا">عروض خاصة</a></li>
+            <li><a href="#باقاتنا">رحلات جماعية</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>اتصل بنا</h3>
+          <ul id="footer-contact-list">
+            <li><i class="fas fa-map-marker-alt"></i> شارع الاستقلال، وسط المدينة، الجزائر العاصمة</li>
+            <li><i class="fas fa-phone-alt"></i> +213 123 456 789</li>
+            <li><i class="fab fa-whatsapp"></i> +213 123 456 789</li>
+            <li><i class="fas fa-envelope"></i> info@almuhajir-travel.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p id="copyright-text">جميع الحقوق محفوظة &copy; 2023 وكالة قافلة المسك </p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp-float" id="whatsapp-float" target="_blank" aria-label="واتساب">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <div class="scroll-top" id="scrollTop" aria-label="الانتقال إلى الأعلى">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </div>
+
+  <div class="chatbot-container">
+    <div class="chatbot-button" id="chatbotButton" aria-label="فتح المساعد الإفتراضي">
+      <i class="fas fa-robot" aria-hidden="true"></i>
+    </div>
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <h3><i class="fas fa-robot"></i> مساعد العمرة</h3>
+        <button class="chatbot-close" id="chatbotClose" aria-label="إغلاق النافذة"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="message bot-message" id="initial-bot-message">
+          مرحباً بك في وكالة قافلة المسك ! كيف يمكنني مساعدتك في تنظيم رحلتك للعمرة؟
+          <div class="quick-questions">
+            <button class="quick-question" data-question="الباقات المتاحة">الباقات المتاحة</button>
+            <button class="quick-question" data-question="الأسعار">الأسعار</button>
+            <button class="quick-question" data-question="الوثائق المطلوبة">الوثائق المطلوبة</button>
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-input">
+        <input type="text" id="chatbotInput" placeholder="اكتب رسالتك هنا...">
+        <button id="chatbotSend" aria-label="إرسال"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Wait for config and DOM
+    document.addEventListener('DOMContentLoaded', function () {
+      // Mobile menu functionality
+      const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+      const mobileNav = document.getElementById('mobileNav');
+      const mobileNavClose = document.getElementById('mobileNavClose');
+      const overlay = document.getElementById('overlay');
+      
+      if (mobileMenuToggle) {
+        mobileMenuToggle.addEventListener('click', function() {
+          mobileNav.classList.add('active');
+          overlay.classList.add('active');
+        });
+      }
+      
+      if (mobileNavClose) {
+        mobileNavClose.addEventListener('click', function() {
+          mobileNav.classList.remove('active');
+          overlay.classList.remove('active');
+        });
+      }
+      
+      if (overlay) {
+        overlay.addEventListener('click', function() {
+          mobileNav.classList.remove('active');
+          overlay.classList.remove('active');
+        });
+      }
+      
+      // FAQ toggle functionality
+      const faqItems = document.querySelectorAll('.faq-item');
+      
+      faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        question.addEventListener('click', () => {
+          item.classList.toggle('active');
+        });
+      });
+      
+      // Scroll to top functionality
+      const scrollTopBtn = document.getElementById('scrollTop');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          scrollTopBtn.classList.add('visible');
+        } else {
+          scrollTopBtn.classList.remove('visible');
+        }
+      });
+      
+      scrollTopBtn.addEventListener('click', function() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+      
+      // Chatbot functionality
+      const chatbotButton = document.getElementById('chatbotButton');
+      const chatbotWindow = document.getElementById('chatbotWindow');
+      const chatbotClose = document.getElementById('chatbotClose');
+      const chatbotSend = document.getElementById('chatbotSend');
+      const chatbotInput = document.getElementById('chatbotInput');
+      const chatbotMessages = document.getElementById('chatbotMessages');
+      
+      if (chatbotButton) {
+        chatbotButton.addEventListener('click', function() {
+          chatbotWindow.style.display = 'flex';
+        });
+      }
+      
+      if (chatbotClose) {
+        chatbotClose.addEventListener('click', function() {
+          chatbotWindow.style.display = 'none';
+        });
+      }
+      
+      // Quick question buttons
+      const quickQuestions = document.querySelectorAll('.quick-question');
+      quickQuestions.forEach(button => {
+        button.addEventListener('click', function() {
+          const question = this.getAttribute('data-question');
+          addUserMessage(question);
+          respondToQuestion(question);
+        });
+      });
+      
+      // Send message on button click
+      if (chatbotSend) {
+        chatbotSend.addEventListener('click', function() {
+          sendMessage();
+        });
+      }
+      
+      // Send message on Enter key
+      if (chatbotInput) {
+        chatbotInput.addEventListener('keypress', function(e) {
+          if (e.key === 'Enter') {
+            sendMessage();
+          }
+        });
+      }
+      
+      function sendMessage() {
+        const message = chatbotInput.value.trim();
+        if (message) {
+          addUserMessage(message);
+          respondToQuestion(message);
+          chatbotInput.value = '';
+        }
+      }
+      
+      function addUserMessage(message) {
+        const messageElement = document.createElement('div');
+        messageElement.classList.add('message', 'user-message');
+        messageElement.textContent = message;
+        chatbotMessages.appendChild(messageElement);
+        chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+      }
+      
+      function addBotMessage(message) {
+        const messageElement = document.createElement('div');
+        messageElement.classList.add('message', 'bot-message');
+        messageElement.textContent = message;
+        chatbotMessages.appendChild(messageElement);
+        chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+      }
+      
+      function respondToQuestion(question) {
+        // Simple response logic - in a real implementation, this would be more sophisticated
+        let response = '';
+        
+        if (question.includes('باقة') || question.includes('الباقات')) {
+          response = 'نقدم ثلاث باقات رئيسية: الباقة الأساسية (تبدأ من 800 دولار)، الباقة المميزة (تبدأ من 1200 دولار)، والباقة الفاخرة (تبدأ من 1800 دولار). هل تريد معرفة المزيد عن أي باقة محددة؟';
+        } else if (question.includes('سعر') || question.includes('أسعار') || question.includes('تكلفة')) {
+          response = 'أسعارنا تبدأ من 800 دولار للباقة الأساسية وتصل إلى 1800 دولار للباقة الفاخرة. يمكننا أيضًا تخصيص باقة تناسب ميزانيتك واحتياجاتك الخاصة. هل تريد معرفة المزيد؟';
+        } else if (question.includes('وثيقة') || question.includes('مستند') || question.includes('جواز')) {
+          response = 'الوثائق المطلوبة هي: جواز سفر ساري المفعول لمدة لا تقل عن 6 أشهر، صورتان شخصيتان بخلفية بيضاء، استمارة طلب تأشيرة العمرة، وبطاقة الهوية الوطنية. هل تحتاج إلى مساعدة في تجهيز هذه الوثائق؟';
+        } else {
+          response = 'شكرًا لسؤالك. يمكنني مساعدتك في معلومات عن باقات العمرة، الأسعار، الوثائق المطلوبة، أو أي استفسار آخر. ما الذي تود معرفته بالضبط؟';
+        }
+        
+        // Simulate typing delay
+        setTimeout(() => {
+          addBotMessage(response);
+        }, 1000);
+      }
+      
+      // Gallery tabs functionality
+      const galleryTabs = document.querySelectorAll('.gallery-tab');
+      
+      galleryTabs.forEach(tab => {
+        tab.addEventListener('click', function() {
+          // Remove active class from all tabs
+          galleryTabs.forEach(t => t.classList.remove('active'));
+          // Add active class to clicked tab
+          this.classList.add('active');
+          
+          // In a real implementation, you would filter gallery items here
+          // based on the data-filter attribute
+        });
+      });
+    });
+    
+      // Fade-in effect on scroll
+  document.addEventListener("DOMContentLoaded", function() {
+    const mapContainer = document.getElementById('map-container');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          mapContainer.classList.add('visible');
+          observer.unobserve(mapContainer);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    observer.observe(mapContainer);
+  });
+  </script>
+</body>
+</html>
